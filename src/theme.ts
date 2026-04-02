@@ -1,0 +1,25 @@
+export const theme = {
+  colors: {
+    canvas: "#faf8f4",
+    paper: "#fffdfa",
+    paperSoft: "#f5efe7",
+    ink: "#435852",
+    muted: "#72827c",
+    line: "#d8dfd9",
+    brand: "#435852",
+    brandSoft: "#eef1eb",
+    accent: "#a5be8a",
+    warm: "#f7e2d2",
+    gold: "#d8ac84",
+    rose: "#f1c8bb",
+    shadow: "#352819",
+  },
+  radii: {
+    sm: 12,
+    md: 18,
+    lg: 28,
+    xl: 40,
+    pill: 999,
+  },
+  spacing: (value: number) => value * 8,
+};

@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Trove",
+    "slug": "trove",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "ios",
+      "web"
+    ],
+    "web": {
+      "bundler": "metro"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.trove.app"
+    }
+  }
+}
